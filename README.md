@@ -93,20 +93,7 @@ JAVA_HOME=/path/to/jdk-25 ./gradlew build
 - Windows SMTC 链路用 JSON 假源验证，未在真机 Windows 会话下截图。
 - 准星命中沿用原版 `minecraft.hitResult`，鼠标未锁定的远程环境需把指针移到窗口中心。
 
-## 截图
 
-| | |
-|---|---|
-| ![hud](screenshots/hud-block.png) | ![config](screenshots/config.png) |
-| 方块信息 | 配置页 |
-| ![container](screenshots/container.png) | ![weather](screenshots/weather-mobs.png) |
-| 容器网格 | 天气与生物图标 |
-| ![daynight](screenshots/day-night.png) | ![sun](screenshots/sun-and-slots.png) |
-| 太阳 / 月亮八相 | 12 芒太阳与槽位白边 |
-| ![skin](screenshots/player-skin.png) | ![notify](screenshots/notification.png) |
-| 玩家皮肤头像 | 通知卡（无色条） |
-| ![chat](screenshots/chat.png) | ![bg](screenshots/backgrounds.png) |
-| 聊天展开 | 三种背景 |
 
 ## 版本 1.0
 
