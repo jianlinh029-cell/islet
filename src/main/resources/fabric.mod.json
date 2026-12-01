@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "islet",
+	"version": "${version}",
+	"name": "Islet",
+	"description": "灵动岛式的游戏内信息中枢：看向什么，岛就长成什么。",
+	"authors": [
+		"Suiyun"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/islet/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.suiyun.islet.IsletServer"
+		],
+		"client": [
+			"dev.suiyun.islet.IsletClient"
+		],
+		"modmenu": [
+			"dev.suiyun.islet.compat.IsletModMenu"
+		]
+	},
+	"suggests": {
+		"modmenu": "*"
+	},
+	"mixins": [
+		"islet.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

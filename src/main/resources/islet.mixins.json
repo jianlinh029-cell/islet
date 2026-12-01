@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.suiyun.islet.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AdvancementToastAccessor",
+    "ToastManagerMixin",
+    "ChatScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
